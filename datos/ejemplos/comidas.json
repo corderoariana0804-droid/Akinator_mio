@@ -1,0 +1,84 @@
+{
+    "tipo": "pregunta",
+    "texto": "¿Es una comida dulce?",
+    "si": {
+        "tipo": "pregunta",
+        "texto": "¿Tiene chocolate?",
+        "si": {
+            "tipo": "respuesta",
+            "texto": "brownie"
+        },
+        "no": {
+            "tipo": "pregunta",
+            "texto": "¿Es frío?",
+            "si": {
+                "tipo": "respuesta",
+                "texto": "helado"
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Es un pastel?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "queque"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "galleta"
+                }
+            }
+        }
+    },
+    "no": {
+        "tipo": "pregunta",
+        "texto": "¿Es comida rápida?",
+        "si": {
+            "tipo": "pregunta",
+            "texto": "¿Tiene carne dentro de pan?",
+            "si": {
+                "tipo": "respuesta",
+                "texto": "hamburguesa"
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Es triangular?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "pizza"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "papas fritas"
+                }
+            }
+        },
+        "no": {
+            "tipo": "pregunta",
+            "texto": "¿Es de arroz?",
+            "si": {
+                "tipo": "respuesta",
+                "texto": "gallo pinto"
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Es sopa?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "olla de carne"
+                },
+                "no": {
+                    "tipo": "pregunta",
+                    "texto": "¿Tiene pasta?",
+                    "si": {
+                        "tipo": "respuesta",
+                        "texto": "espagueti"
+                    },
+                    "no": {
+                        "tipo": "respuesta",
+                        "texto": "ensalada"
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,76 @@
+{
+    "tipo": "pregunta",
+    "texto": "¿Es un animal doméstico?",
+    "si": {
+        "tipo": "pregunta",
+        "texto": "¿Maúlla?",
+        "si": {
+            "tipo": "respuesta",
+            "texto": "gato"
+        },
+        "no": {
+            "tipo": "pregunta",
+            "texto": "¿Ladra?",
+            "si": {
+                "tipo": "respuesta",
+                "texto": "perro"
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Vive en una jaula?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "hámster"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "conejo"
+                }
+            }
+        }
+    },
+    "no": {
+        "tipo": "pregunta",
+        "texto": "¿Vive en el agua?",
+        "si": {
+            "tipo": "pregunta",
+            "texto": "¿Es muy grande?",
+            "si": {
+                "tipo": "respuesta",
+                "texto": "ballena"
+            },
+            "no": {
+                "tipo": "respuesta",
+                "texto": "pez payaso"
+            }
+        },
+        "no": {
+            "tipo": "pregunta",
+            "texto": "¿Tiene melena?",
+            "si": {
+                "tipo": "respuesta",
+                "texto": "león"
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Tiene rayas?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "cebra"
+                },
+                "no": {
+                    "tipo": "pregunta",
+                    "texto": "¿Es un ave?",
+                    "si": {
+                        "tipo": "respuesta",
+                        "texto": "águila"
+                    },
+                    "no": {
+                        "tipo": "respuesta",
+                        "texto": "serpiente"
+                    }
+                }
+            }
+        }
+    }
+}

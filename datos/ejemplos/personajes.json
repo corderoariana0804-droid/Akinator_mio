@@ -1,0 +1,84 @@
+{
+    "tipo": "pregunta",
+    "texto": "¿Es de anime?",
+    "si": {
+        "tipo": "pregunta",
+        "texto": "¿Es ninja?",
+        "si": {
+            "tipo": "respuesta",
+            "texto": "Naruto"
+        },
+        "no": {
+            "tipo": "pregunta",
+            "texto": "¿Tiene cabello amarillo?",
+            "si": {
+                "tipo": "respuesta",
+                "texto": "Sailor Moon"
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Es de Dragon Ball?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Goku"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "Luffy"
+                }
+            }
+        }
+    },
+    "no": {
+        "tipo": "pregunta",
+        "texto": "¿Es de Disney?",
+        "si": {
+            "tipo": "pregunta",
+            "texto": "¿Es una princesa?",
+            "si": {
+                "tipo": "respuesta",
+                "texto": "Mulán"
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Es un ratón?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Mickey Mouse"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "Simba"
+                }
+            }
+        },
+        "no": {
+            "tipo": "pregunta",
+            "texto": "¿Es superhéroe?",
+            "si": {
+                "tipo": "pregunta",
+                "texto": "¿Usa traje de murciélago?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Batman"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "Spider-Man"
+                }
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Es mago?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Harry Potter"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "Sherlock Holmes"
+                }
+            }
+        }
+    }
+}

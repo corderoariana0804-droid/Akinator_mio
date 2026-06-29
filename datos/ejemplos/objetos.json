@@ -1,0 +1,84 @@
+{
+    "tipo": "pregunta",
+    "texto": "¿Es un objeto tecnológico?",
+    "si": {
+        "tipo": "pregunta",
+        "texto": "¿Sirve para llamar?",
+        "si": {
+            "tipo": "respuesta",
+            "texto": "celular"
+        },
+        "no": {
+            "tipo": "pregunta",
+            "texto": "¿Se usa para escribir trabajos?",
+            "si": {
+                "tipo": "respuesta",
+                "texto": "computadora"
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Se usa en la muñeca?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "reloj inteligente"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "audífonos"
+                }
+            }
+        }
+    },
+    "no": {
+        "tipo": "pregunta",
+        "texto": "¿Se usa en la cocina?",
+        "si": {
+            "tipo": "pregunta",
+            "texto": "¿Sirve para calentar comida?",
+            "si": {
+                "tipo": "respuesta",
+                "texto": "microondas"
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Sirve para cortar?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "cuchillo"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "licuadora"
+                }
+            }
+        },
+        "no": {
+            "tipo": "pregunta",
+            "texto": "¿Se usa para estudiar?",
+            "si": {
+                "tipo": "pregunta",
+                "texto": "¿Tiene hojas?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "cuaderno"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "lápiz"
+                }
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Se usa para sentarse?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "silla"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "sombrilla"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,76 @@
+{
+    "tipo": "pregunta",
+    "texto": "¿Es un lugar natural?",
+    "si": {
+        "tipo": "pregunta",
+        "texto": "¿Tiene mucha agua?",
+        "si": {
+            "tipo": "respuesta",
+            "texto": "playa"
+        },
+        "no": {
+            "tipo": "pregunta",
+            "texto": "¿Tiene árboles?",
+            "si": {
+                "tipo": "respuesta",
+                "texto": "bosque"
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Es muy alto?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "montaña"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "volcán"
+                }
+            }
+        }
+    },
+    "no": {
+        "tipo": "pregunta",
+        "texto": "¿Es un lugar de estudio?",
+        "si": {
+            "tipo": "respuesta",
+            "texto": "universidad"
+        },
+        "no": {
+            "tipo": "pregunta",
+            "texto": "¿Es para comprar cosas?",
+            "si": {
+                "tipo": "respuesta",
+                "texto": "supermercado"
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Es para ver películas?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "cine"
+                },
+                "no": {
+                    "tipo": "pregunta",
+                    "texto": "¿Es para viajar?",
+                    "si": {
+                        "tipo": "respuesta",
+                        "texto": "aeropuerto"
+                    },
+                    "no": {
+                        "tipo": "pregunta",
+                        "texto": "¿Es para comer?",
+                        "si": {
+                            "tipo": "respuesta",
+                            "texto": "restaurante"
+                        },
+                        "no": {
+                            "tipo": "respuesta",
+                            "texto": "hospital"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

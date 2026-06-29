@@ -1,0 +1,28 @@
+{
+    "tipo": "pregunta",
+    "texto": "¿Es un animal?",
+    "si": {
+        "tipo": "pregunta",
+        "texto": "¿Maúlla?",
+        "si": {
+            "tipo": "respuesta",
+            "texto": "gato"
+        },
+        "no": {
+            "tipo": "respuesta",
+            "texto": "perro"
+        }
+    },
+    "no": {
+        "tipo": "pregunta",
+        "texto": "¿Canta?",
+        "si": {
+            "tipo": "respuesta",
+            "texto": "BTS"
+        },
+        "no": {
+            "tipo": "respuesta",
+            "texto": "computadora"
+        }
+    }
+}
